@@ -1,10 +1,9 @@
-/* 🌸 Фон */
 body {
     margin: 0;
     font-family: 'Poppins', sans-serif;
     background: linear-gradient(-45deg, #fceabb, #f8b500, #fbc2eb, #e6dee9);
     background-size: 400% 400%;
-    animation: gradientBG 20s ease infinite; /* плавная магия */
+    animation: gradientBG 20s ease infinite;
     color: #333;
     text-align: center;
     padding: 20px;
@@ -35,7 +34,7 @@ body {
     font-family: 'Poppins', sans-serif;
     font-size: 18px;
     line-height: 1.8;
-    background: rgba(255, 255, 255, 0.85); 
+    background: rgba(255, 255, 255, 0.85);
     color: #2c3e50;
     padding: 25px;
     border-radius: 14px;
@@ -50,7 +49,7 @@ body {
     font-family: 'Playfair Display', serif;
     font-size: 32px;
     font-weight: bold;
-    color: #d4af37; /* золотое начало */
+    color: #d4af37;
     margin-right: 6px;
   }
   
@@ -69,8 +68,7 @@ body {
     box-shadow: 0 12px 28px rgba(0,0,0,0.3);
   }
   
-  /* 🔘 Кнопки со стрелками */
-
+  /* 🎵 Аудио */
   audio {
     width: 100%;
     max-width: 400px;
@@ -78,20 +76,21 @@ body {
     display: block;
     border-radius: 10px;
     background: rgba(255, 255, 255, 0.6);
-    backdrop-filter: blur(6px); /* стеклянный эффект */
+    backdrop-filter: blur(6px);
     padding: 6px;
     box-shadow: 0 4px 14px rgba(0,0,0,0.1);
   }
-/* Контейнер с кнопками */
-.buttons {
+  
+  /* 🔘 Контейнер с кнопками */
+  .buttons {
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 25px; /* расстояние между кнопками */
+    gap: 25px;
     margin-top: 30px;
   }
   
-  /* Кнопки стрелки */
+  /* Кнопки-стрелки */
   a.button {
     width: 55px;
     height: 55px;
@@ -139,7 +138,7 @@ body {
   
   /* Выпадающий список */
   .menu-list {
-    max-height: 100px; /* ограничиваем высоту */
+    max-height: 150px; /* ограничиваем высоту */
     overflow-y: auto;
     display: none;
     position: absolute;
@@ -173,4 +172,6 @@ body {
     display: block;
   }
   
+  
+
   
